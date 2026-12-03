@@ -1,3 +1,4 @@
+
 # AI Social Media Automation Platform MVP (MERN Stack)
 
 A professional, easy-to-maintain, full-stack **MERN (MongoDB, Express, React, Node.js)** Social Media Automation Platform MVP. Built using **JavaScript (no TypeScript)** and modern SaaS UI design principles.
@@ -137,3 +138,5 @@ See `.env.example` at root for detailed key instructions:
 - **Media**: `GET /api/media`, `POST /api/media` (image upload), `DELETE /api/media/:id`
 - **Social Accounts**: `GET /api/social-accounts`, `POST /api/social-accounts/connect`
 - **Analytics**: `GET /api/analytics`
+
+
